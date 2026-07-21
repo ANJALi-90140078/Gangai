@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gangai Farms | गंगाई फार्म्स - संतुलित पशुआहार & उच्च दर्जेदार खाद्य</title>
+    <meta name="description" content="गंगाई फार्म्स (Gangai Farms) - नायगाव बाजार, नांदेड. उच्च प्रतीचे संतुलित पशुखाद्य, कुक्कुट आहार व शेळी आहार उत्पादन. दुधातील फॅट आणि SNF मध्ये वाढ करणारे विश्वासू खाद्य.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Marathi:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Marquee Ticker -->
+    <div class="top-marquee-bar">
+        <div class="marquee-track">
+            <span class="marquee-item"><i class="fa-solid fa-wheat-awn"></i> जनावरांच्या पोषणासाठी उच्च दर्जाचे संतुलित खाद्य</span>
+            <span class="marquee-item"><i class="fa-solid fa-cow"></i> दुधाळ जनावरांसाठी विशेष समृद्ध खाद्य उपलब्ध</span>
+            <span class="marquee-item"><i class="fa-solid fa-chart-line"></i> दुधातील फॅट (Fat) व SNF मध्ये हमखास वाढ!</span>
+            <span class="marquee-item"><i class="fa-solid fa-leaf"></i> १००% नैसर्गिक आणि रासायनिक मुक्त उत्पादने</span>
+            <span class="marquee-item"><i class="fa-solid fa-industry"></i> दररोज २० मॅट्रिक टन अत्याधुनिक उत्पादन क्षमता</span>
+            <span class="marquee-item"><i class="fa-solid fa-award"></i> गंगाई फार्म्स – आरोग्यदायी पशुपालनासाठी तुमचा भरोसेमंद ब्रँड!</span>
+            <!-- Duplicate for seamless looping -->
+            <span class="marquee-item"><i class="fa-solid fa-wheat-awn"></i> जनावरांच्या पोषणासाठी उच्च दर्जाचे संतुलित खाद्य</span>
+            <span class="marquee-item"><i class="fa-solid fa-cow"></i> दुधाळ जनावरांसाठी विशेष समृद्ध खाद्य उपलब्ध</span>
+            <span class="marquee-item"><i class="fa-solid fa-chart-line"></i> दुधातील फॅट (Fat) व SNF मध्ये हमखास वाढ!</span>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-img-wrapper">
+                    <img src="ganagais.jpeg" alt="Gangai Farms Logo" class="brand-logo-img" onerror="this.src='ga2i.JPG'">
+                </div>
+                <div class="logo-text-block">
+                    <span class="brand-title">GANGAI FARMS</span>
+                    <span class="brand-subtitle">गंगाई फार्म्स | संतुलित पशुआहार</span>
+                </div>
+            </a>
+
+            <nav class="desktop-nav">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">मुख्य (Home)</a></li>
+                    <li><a href="#about" class="nav-link">आमच्याबद्दल (About)</a></li>
+                    <li><a href="#products" class="nav-link">उत्पादने (Products)</a></li>
+                    <li><a href="#calculator" class="nav-link">नफा कॅल्क्युलेटर</a></li>
+                    <li><a href="#why-us" class="nav-link">वैशिष्ट्ये (Why Us)</a></li>
+                    <li><a href="#feedback" class="nav-link">अभिप्राय (Feedback)</a></li>
+                    <li><a href="#contact" class="nav-link">संपर्क (Contact)</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-cta-group">
+                <a href="tel:9156623051" class="btn btn-call-nav">
+                    <i class="fa-solid fa-phone"></i> <span>9156623051</span>
+                </a>
+                <a href="https://wa.me/919156623051?text=नमस्कार, मला गंगाई फार्म्सच्या उत्पादनांविषयी माहिती हवी आहे." target="_blank" rel="noopener" class="btn btn-whatsapp-header">
+                    <i class="fa-brands fa-whatsapp"></i> <span>WhatsApp</span>
+                </a>
+                <button class="mobile-hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay Nav -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <div class="drawer-logo">
+                <img src="ganagais.jpeg" alt="Logo">
+                <span>गंगाई फार्म्स</span>
+            </div>
+            <button class="close-drawer" id="close-drawer-btn">&times;</button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">मुख्य (Home)</a></li>
+            <li><a href="#about" class="mobile-link">आमच्याबद्दल (About Us)</a></li>
+            <li><a href="#products" class="mobile-link">उत्पादने (Products)</a></li>
+            <li><a href="#calculator" class="mobile-link">नफा कॅल्क्युलेटर (Calculator)</a></li>
+            <li><a href="#why-us" class="mobile-link">आमची वैशिष्ट्ये (Why Us)</a></li>
+            <li><a href="#feedback" class="mobile-link">अभिप्राय (Feedback)</a></li>
+            <li><a href="#contact" class="mobile-link">संपर्क (Contact)</a></li>
+        </ul>
+        <div class="drawer-contact-info">
+            <p><i class="fa-solid fa-location-dot"></i> नायगाव बाजार, जि. नांदेड</p>
+            <p><i class="fa-solid fa-phone"></i> +91 9156623051</p>
+            <a href="https://wa.me/919156623051?text=नमस्कार, मला गंगाई फार्म्स उत्पादनांबद्दल माहिती हवी आहे." target="_blank" class="btn btn-whatsapp-full"><i class="fa-brands fa-whatsapp"></i> WhatsApp द्वारे संपर्क</a>
+        </div>
+    </div>
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="section-container hero-content-grid">
+                <div class="hero-text-col">
+                    <div class="hero-badge animate-pulse">
+                        <i class="fa-solid fa-shield-halved"></i> दररोज २० मॅट्रिक टन उत्पादन क्षमता | १-क्रमांक पशुआहार
+                    </div>
+                    <h1 class="hero-title">
+                        Nourishing Livestock,<br>
+                        <span class="text-gradient">Empowering Farmers</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        उत्तम प्रतीचे संतुलित पशु, पक्षी व शेळी आहार
+                    </p>
+                    <p class="hero-description">
+                        पशुआहार तज्ञ, पशुवैद्यकीय डॉक्टर व पोषणतज्ञांच्या सखोल संशोधनातून निर्मित. जनावरांचे आरोग्य उत्तम ठेवून दुधातील फॅट (Fat) आणि SNF वाढवण्यासाठी गंगाई फार्म्सचे प्रीमियम संतुलित खाद्य!
+                    </p>
+                    <div class="hero-cta-buttons">
+                        <a href="#products" class="btn btn-primary-gold">
+                            <i class="fa-solid fa-basket-shopping"></i> उत्पादने पहा (Explore Products)
+                        </a>
+                        <a href="https://wa.me/919156623051?text=नमस्कार, मला गंगाई फार्म्स उत्पादनांविषयी चौकशी करायची आहे." target="_blank" class="btn btn-whatsapp-hero">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp ऑर्डर करा
+                        </a>
+                    </div>
+
+                    <!-- Highlight Badges -->
+                    <div class="hero-stats-row">
+                        <div class="stat-box">
+                            <span class="stat-number" data-target="20">20</span><span class="stat-unit">MT/दिवस</span>
+                            <span class="stat-label">उत्पादन क्षमता</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-target="100">100</span><span class="stat-unit">%</span>
+                            <span class="stat-label">नैसर्गिक व सुरक्षित</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" data-target="10000">10,000</span><span class="stat-unit">+</span>
+                            <span class="stat-label">समाधानी शेतकरी</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual-col">
+                    <div class="hero-image-card">
+                        <img src="hero-bg.png" alt="Gangai Farms Livestock" class="hero-main-img" onerror="this.src='wallp.jpeg'">
+                        <div class="floating-badge badge-top-right">
+                            <i class="fa-solid fa-cow text-accent"></i>
+                            <div>
+                                <strong>दुधातील फॅट वाढीची गॅरंटी</strong>
+                                <small>Fat & SNF Maximizer</small>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <i class="fa-solid fa-award text-gold"></i>
+                            <div>
+                                <strong>१००% गुणवत्ता सिद्ध</strong>
+                                <small>डॉक्टरांचे संशोधन</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Trust Strip -->
+        <section class="trust-strip">
+            <div class="section-container trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                    <div class="trust-text">
+                        <h4>पशुआहार तज्ञांचे संशोधन</h4>
+                        <p>वैद्यकीय तज्ञांच्या मार्गदर्शनाखाली निर्मिती</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fa-solid fa-fill-drip"></i></div>
+                    <div class="trust-text">
+                        <h4>दूध फॅट व SNF वाढ</h4>
+                        <p>जास्तीत जास्त दुधाळ उत्पादन व नफा</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fa-solid fa-industry"></i></div>
+                    <div class="trust-text">
+                        <h4>२० MT/दिवस क्षमता</h4>
+                        <p>अत्याधुनिक स्वयंचलित प्लांट</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    <div class="trust-text">
+                        <h4>थेट कंपनी पुरवठा</h4>
+                        <p>वास्तवीक दर आणि जलद डिलिव्हरी</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section scroll-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-building-wheat"></i> आमच्याबद्दल माहिती</span>
+                   
+                    <h2 class="section-title">Welcome to Gangai Farms | गंगाई फार्म्स</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid-main">
+                    <div class="about-content-card glass-card">
+                        <div class="card-badge"><i class="fa-solid fa-hand-holding-hand"></i> प्रस्तावना (Introduction)</div>
+                        <h3>पशुखाद्य उत्पादनातील विश्वासाचे आणि गुणवत्तेचे प्रतीक</h3>
+                        <p>
+                            गंगाई फार्म्स मध्ये आपले स्वागत आहे. पशुखाद्य उत्पादन उद्योगातील एक अग्रगण्य नाव असलेल्या <strong>'गंगाई फार्म्स'</strong> या कंपनीकडे अत्याधुनिक सुविधा उपलब्ध आहेत, जिथे दररोज <strong>२० मॅट्रिक टन (20 Metric Tons)</strong> पशुखाद्य उत्पादन करण्याची प्रचंड क्षमता आहे.
+                        </p>
+                        <p>
+                            आम्ही उच्च दर्जाचे पशुखाद्य तयार करण्यासाठी उच्च प्रतीचे घटक मिळवण्यावर कटाक्षाने भर देतो, जेणेकरून तुमचे प्राणी सर्वोत्तम कामगिरी करू शकतील. पशुधनाला जीवनाच्या वेगवेगळ्या टप्प्यावर विविध प्रकारच्या पौष्टिक घटकांची आवश्यकता असते. त्या अनुषंगाने 'गंगाई फार्म्सने' सखोल संशोधन करून विविध प्रकारच्या पशुखाद्याची निर्मिती केली आहे.
+                        </p>
+                        <div class="mission-highlight-box">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p>
+                                <strong>गंगाई फार्म्सचा उद्देश:</strong> ग्रामीण भारतीयांना रोजगाराच्या संधी उपलब्ध करून देणे आणि पशुपालकांना पौष्टिक व आर्थिक सुरक्षा प्रदान करणे हा आहे.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="about-vision-card glass-card">
+                        <div class="card-badge gold-badge"><i class="fa-solid fa-eye"></i> आमची दृष्टी (Our Vision)</div>
+                        <h3>शास्त्रीय संशोधन व उच्च गुणवत्ता</h3>
+                        <p>
+                            पशुखाद्याची पौष्टिक गुणवत्ता सर्वोच्च पातळीपर्यंत कायम राहण्यासाठी पशुआहार तज्ञ, पशुवैद्यकीय डॉक्टर, पोषणतज्ञ व नामांकित वैज्ञानिक हे 'गंगाई फार्म्स' साठी सतत संशोधन करत आहेत.
+                        </p>
+                        <ul class="vision-checklist">
+                            <li><i class="fa-solid fa-circle-check text-green"></i> दुधाचे प्रमाण, दुधातील फॅट (Fat) आणि SNF वाढण्यास उपयुक्त.</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> जनावरांचे आरोग्य निरोगी व प्रतिकारशक्ती मजबूत ठेवणे.</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> प्रीमियम व उत्कृष्ट घटकांपासून बनवलेले १००% शुद्ध पशुआहार.</li>
+                            <li><i class="fa-solid fa-circle-check text-green"></i> वासरांची जलद वाढ व जनावरांची प्रजनन क्षमता सुधारणे.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Importance of Balanced Feed Card -->
+                <div class="importance-banner-card">
+                    <div class="banner-icon-side">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <div class="banner-text-side">
+                        <h3>संतुलित पशुखाद्याचे महत्त्व (Importance of Balanced Feed)</h3>
+                        <p>
+                            जनावरांच्या योग्य वाढीसाठी आणि नियमित दूध उत्पादनासाठी संतुलित आहार अत्यंत आवश्यक असतो. गंगाई फार्म्सचे खाद्य जनावरांची प्रजननक्षमता सुधारते, वासरांच्या वाढीचा दर वाढवते आणि दूध उत्पादनाचा खर्च कमी करून पशुपालकांना जास्तीत जास्त नफा मिळवून देते.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products-section scroll-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-boxes-stacked"></i> आमची उत्पादने</span>
+                    <h2 class="section-title">Our Premium Product Range | गंगाई उत्पादने</h2>
+                    <p class="section-desc">पशू, पक्षी व शेळ्यांच्या सर्वांगीण पोषणासाठी खास तयार केलेले आहार</p>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Product Category Filter -->
+                <div class="product-filters">
+                    <button class="filter-btn active" data-filter="all">सर्व उत्पादने (All)</button>
+                    <button class="filter-btn" data-filter="cattle"><i class="fa-solid fa-cow"></i> Cattle Feed (पशुआहार)</button>
+                    <button class="filter-btn" data-filter="poultry"><i class="fa-solid fa-feather-pointed"></i> Poultry Feed (कुक्कुट आहार)</button>
+                    <button class="filter-btn" data-filter="goat"><i class="fa-solid fa-square-person-confused"></i> Goat Feed (शेळी आहार)</button>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1: Cattle Feed -->
+                    <div class="product-card glass-card" data-category="cattle">
+                        <div class="product-img-box">
+                            <img src="ga2i.JPG" alt="Cattle Feed" class="product-img" onerror="this.src='hero-bg.png'">
+                            <span class="product-tag-badge">गाय व म्हशीसाठी</span>
+                        </div>
+                        <div class="product-info-box">
+                            <div class="product-header">
+                                <h3>Cattle Feed (संतुलित पशुआहार)</h3>
+                                <span class="product-sub">दूध व फॅट वाढवणारा विशेष आहार</span>
+                            </div>
+                            <p class="product-desc-text">
+                                दूध उत्पादन वाढवण्यासाठी आणि जनावरांच्या आरोग्यासाठी धान्य, पेंड आणि खनिज मिश्रणापासून तयार केलेले संतुलित उच्च-दर्जाचे खाद्य.
+                            </p>
+                            <div class="product-specs">
+                                <span class="spec-chip"><i class="fa-solid fa-glass-water"></i> दुधातील फॅट (Fat) वाढ</span>
+                                <span class="spec-chip"><i class="fa-solid fa-shield-virus"></i> SNF & प्रतिकारशक्ती</span>
+                                <span class="spec-chip"><i class="fa-solid fa-square-check"></i> पचनसुलभ घटक</span>
+                            </div>
+                            <div class="product-footer">
+                                <a href="https://wa.me/919156623051?text=नमस्कार, मला Cattle Feed (पशुआहार) बद्दल माहिती व दरपत्रक हवे आहे." target="_blank" class="btn btn-whatsapp-card">
+                                    <i class="fa-brands fa-whatsapp"></i> अधिक माहिती व ऑर्डर
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Poultry Feed -->
+                    <div class="product-card glass-card" data-category="poultry">
+                        <div class="product-img-box">
+                            <img src="cock.jpeg" alt="Poultry Feed" class="product-img" onerror="this.src='hero-bg.png'">
+                            <span class="product-tag-badge tag-poultry">कुक्कुटपालनासाठी</span>
+                        </div>
+                        <div class="product-info-box">
+                            <div class="product-header">
+                                <h3>Poultry Feed (कुक्कुट आहार)</h3>
+                                <span class="product-sub">जलद वाढ व उत्तम FCR साठी</span>
+                            </div>
+                            <p class="product-desc-text">
+                                पक्षांच्या जलद वाढीसाठी आणि उत्तम आरोग्यासाठी उच्च प्रतीचे पौष्टिक खाद्य. हे FCR (Feed Conversion Ratio) सुधारण्यास अत्यंत मदत करते.
+                            </p>
+                            <div class="product-specs">
+                                <span class="spec-chip"><i class="fa-solid fa-arrow-trend-up"></i> FCR मध्ये सुधारणा</span>
+                                <span class="spec-chip"><i class="fa-solid fa-weight-scale"></i> वेगाने वजन वाढ</span>
+                                <span class="spec-chip"><i class="fa-solid fa-egg"></i> उच्च प्रोटीन फॉर्म्युला</span>
+                            </div>
+                            <div class="product-footer">
+                                <a href="https://wa.me/919156623051?text=नमस्कार, मला Poultry Feed (कुक्कुट आहार) बद्दल माहिती व दरपत्रक हवे आहे." target="_blank" class="btn btn-whatsapp-card">
+                                    <i class="fa-brands fa-whatsapp"></i> अधिक माहिती व ऑर्डर
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Goat Feed -->
+                    <div class="product-card glass-card" data-category="goat">
+                        <div class="product-img-box">
+                            <img src="goat.jpeg" alt="Goat Feed" class="product-img" onerror="this.src='hero-bg.png'">
+                            <span class="product-tag-badge tag-goat">शेळीपालनासाठी</span>
+                        </div>
+                        <div class="product-info-box">
+                            <div class="product-header">
+                                <h3>Goat Feed (शेळी आहार)</h3>
+                                <span class="product-sub">आरोग्यदायी व वजन वाढीसाठी</span>
+                            </div>
+                            <p class="product-desc-text">
+                                शेळ्यांच्या उत्तम आरोग्यासाठी आणि चांगल्या वजन वाढीसाठी पोषक घटकांनी युक्त विशेष मिश्रण. शेळीपालनासाठी अत्यंत फायदेशीर.
+                            </p>
+                            <div class="product-specs">
+                                <span class="spec-chip"><i class="fa-solid fa-weight-hanging"></i> वेगवान वजन वाढ</span>
+                                <span class="spec-chip"><i class="fa-solid fa-bowl-food"></i> संतुलित पोषण</span>
+                                <span class="spec-chip"><i class="fa-solid fa-coins"></i> अधिक नफा</span>
+                            </div>
+                            <div class="product-footer">
+                                <a href="https://wa.me/919156623051?text=नमस्कार, मला Goat Feed (शेळी आहार) बद्दल माहिती व दरपत्रक हवे आहे." target="_blank" class="btn btn-whatsapp-card">
+                                    <i class="fa-brands fa-whatsapp"></i> अधिक माहिती व ऑर्डर
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Mineral Mixture & Supplement -->
+                    <div class="product-card glass-card" data-category="cattle">
+                        <div class="product-img-box">
+                            <img src="ganagais.jpeg" alt="Mineral Mixture" class="product-img" onerror="this.src='hero-bg.png'">
+                            <span class="product-tag-badge tag-gold">पशु खनिज मिश्रण</span>
+                        </div>
+                        <div class="product-info-box">
+                            <div class="product-header">
+                                <h3>Mineral Mixture & Booster</h3>
+                                <span class="product-sub">विशेष मिनरल व जीवनसत्वे</span>
+                            </div>
+                            <p class="product-desc-text">
+                                जनावरांमधील खनिजांची कमतरता भरून काढण्यासाठी व दूध उत्पादन सातत्यपूर्ण ठेवण्यासाठी जीवनसत्वयुक्त खनिज मिश्रण.
+                            </p>
+                            <div class="product-specs">
+                                <span class="spec-chip"><i class="fa-solid fa-bone"></i> मजबूत हाडे व दात</span>
+                                <span class="spec-chip"><i class="fa-solid fa-dna"></i> प्रजनन क्षमता वाढ</span>
+                                <span class="spec-chip"><i class="fa-solid fa-star"></i> उच्च दर्जा</span>
+                            </div>
+                            <div class="product-footer">
+                                <a href="https://wa.me/919156623051?text=नमस्कार, मला Mineral Mixture बद्दल माहिती हवी आहे." target="_blank" class="btn btn-whatsapp-card">
+                                    <i class="fa-brands fa-whatsapp"></i> अधिक माहिती व ऑर्डर
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Profit & Milk Yield Calculator Widget -->
+        <section id="calculator" class="calculator-section">
+            <div class="section-container">
+                <div class="calculator-wrapper glass-card">
+                    <div class="calculator-header text-center">
+                        <span class="section-tag tag-light"><i class="fa-solid fa-calculator"></i> शेतकरी नफा कॅल्क्युलेटर</span>
+                        <h2>गंगाई फार्म्स वापरा, दूध व उत्पन्न वाढवा!</h2>
+                        <p>तुमच्याकडे किती दुधाळ जनावरे आहेत हे निवडा आणि संभाव्य महिना नफा पहा:</p>
+                    </div>
+
+                    <div class="calculator-body-grid">
+                        <div class="calc-inputs">
+                            <div class="calc-control-group">
+                                <label for="cattle-count">जनावरांची संख्या (Count of Cattle): <span id="cattle-count-val">5</span></label>
+                                <input type="range" id="cattle-count" min="1" max="50" value="5" class="calc-slider">
+                            </div>
+
+                            <div class="calc-control-group">
+                                <label for="milk-per-cow">दररोज सरासरी दूध प्रति जनावर (Liters/day): <span id="milk-val">10</span> L</label>
+                                <input type="range" id="milk-per-cow" min="2" max="30" value="10" class="calc-slider">
+                            </div>
+                        </div>
+
+                        <div class="calc-results-box">
+                            <div class="result-tile">
+                                <span class="tile-title">संभाव्य अतिरिक्त दूध (दररोज)</span>
+                                <span class="tile-value" id="extra-milk-val">+5.0 Liters</span>
+                            </div>
+                            <div class="result-tile">
+                                <span class="tile-title">दूध फॅट मधील वाढ (Fat Increase)</span>
+                                <span class="tile-value" id="fat-increase-val">+0.4% to +0.8%</span>
+                            </div>
+                            <div class="result-tile highlight-tile">
+                                <span class="tile-title">अंदाजे अतिरिक्त मासिक नफा</span>
+                                <span class="tile-value gold-text" id="extra-profit-val">₹ 6,000 / महिना</span>
+                            </div>
+                            <a href="https://wa.me/919156623051?text=नमस्कार, मी नफा कॅल्क्युलेटरवर तपासले. मला गंगाई पशुआहार मागवायचा आहे." target="_blank" class="btn btn-primary-gold btn-calc-cta">
+                                <i class="fa-brands fa-whatsapp"></i> आजच ऑर्डर करून नफा वाढवा!
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us / Key Features -->
+        <section id="why-us" class="why-us-section scroll-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-star"></i> गंगाई फार्म्स का निवडावे?</span>
+                    <h2 class="section-title">Why Choose Gangai Farms | आमचे वेगळेपण</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="why-us-grid">
+                    <div class="why-card glass-card">
+                        <div class="why-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h3>शास्त्रीय संशोधन</h3>
+                        <p>पशुआहार तज्ञ, पशुवैद्यकीय डॉक्टर व पोषणतज्ञांच्या सखोल संशोधनातून निर्मित अत्यंत सुरक्षित आहार.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon"><i class="fa-solid fa-droplet"></i></div>
+                        <h3>फॅट व SNF वाढीची खात्री</h3>
+                        <p>दुधाची गुणवत्ता, फॅट आणि SNF मध्ये लक्षणीय वाढ होऊन दुधाला मिळतो जास्तीत जास्त दर.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon"><i class="fa-solid fa-industry"></i></div>
+                        <h3>२० MT/दिवस स्वयंचलित प्लांट</h3>
+                        <p>अत्याधुनिक तंत्रज्ञान आणि दररोज २० मॅट्रिक टन उत्पादन क्षमतेमुळे ताजे व दर्जेदार पशुआहार.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <h3>उत्पादन खर्च कमी व जास्तीत जास्त नफा</h3>
+                        <p>योग्य दरात उच्च दर्जाचे खाद्य उपलब्ध करून देऊन पशुपालकांचा उत्पादन खर्च कमी करणे.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Farmer Reviews & Testimonials Carousel -->
+        <section class="testimonials-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-comments-dollar"></i> शेतकरी बंधूंचे अनुभव</span>
+                    <h2 class="section-title">Farmer Feedback & Success Stories | अभिप्राय</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card glass-card">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="review-text">
+                            "गंगाई फार्म्सचे पशुआहार वापरण्यास सुरुवात केल्यापासून माझ्या म्हशीच्या दुधातील फॅट ३.६ वरून ४.३ पर्यंत वाढले आहे. दुधाला खूप चांगला भाव मिळतोय!"
+                        </p>
+                        <div class="reviewer-info">
+                            <strong>रमेशराव पाटील</strong>
+                            <span>नायगाव बाजार, नांदेड</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="review-text">
+                            "पोल्ट्री फीड वापरून पक्ष्यांची वाढ खूप छान झाली आणि FCR मध्ये उत्तम फरक पडला. कंपनीकडून वेळेवर उत्तम प्रतीचे खाद्य मिळते."
+                        </p>
+                        <div class="reviewer-info">
+                            <strong>आनंदराव देशमुख</strong>
+                            <span>उमरी, नांदेड</span>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="review-text">
+                            "शेळीपालनासाठी गंगाई गोट फीड अतिशय गुणकारी आहे. शेळ्यांचे आरोग्य निरोगी राहते व वजनात चांगली वाढ दिसून येते."
+                        </p>
+                        <div class="reviewer-info">
+                            <strong>ज्ञानेश्वर कदम</strong>
+                            <span>मुदखेड, नांदेड</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedback & Inquiry Form Section -->
+        <section id="feedback" class="feedback-section scroll-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> संपर्क व अभिप्राय</span>
+                    <h2 class="section-title">Feedback & Inquiry | तुमचा अभिप्राय नोंदवा</h2>
+                    <p class="section-desc">तुमच्या प्रतिक्रिया व पशुखाद्याविषयी विचारपूस करण्यासाठी खालील फॉर्म भरा:</p>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="feedback-form-wrapper glass-card">
+                    <form id="feedbackForm" class="feedback-form" novalidate>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name"><i class="fa-solid fa-user"></i> तुमचे पूर्ण नाव (Full Name)</label>
+                                <input type="text" id="name" placeholder="उदा. रामराव पाटील" required>
+                                <span class="error-msg" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone"><i class="fa-solid fa-phone"></i> फोन नंबर (Mobile No.)</label>
+                                <input type="tel" id="phone" placeholder="१० अंकी मोबाईल नंबर" required>
+                                <span class="error-msg" id="phoneError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email"><i class="fa-solid fa-envelope"></i> ईमेल पत्ता (Email Address)</label>
+                                <input type="email" id="email" placeholder="उदा. example@gmail.com" required>
+                                <span class="error-msg" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="productSelect"><i class="fa-solid fa-box"></i> उत्पादनाची निवड (Select Product)</label>
+                                <select id="productSelect">
+                                    <option value="Cattle Feed">Cattle Feed (पशुआहार)</option>
+                                    <option value="Poultry Feed">Poultry Feed (कुक्कुट आहार)</option>
+                                    <option value="Goat Feed">Goat Feed (शेळी आहार)</option>
+                                    <option value="Mineral Mixture">Mineral Mixture & Supplements</option>
+                                    <option value="General Query">इतर चौकशी</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="feedbackMsg"><i class="fa-solid fa-comment-dots"></i> तुमचा अभिप्राय / संदेश (Message)</label>
+                            <textarea id="feedbackMsg" rows="4" placeholder="तुमचा अभिप्राय किंवा आवश्यक असलेल्या पशुखाद्याचे प्रमाण येथे लिहा..." required></textarea>
+                            <span class="error-msg" id="feedbackError"></span>
+                        </div>
+
+                        <div class="form-submit-row text-center">
+                            <button type="submit" class="btn btn-primary-gold btn-submit">
+                                <i class="fa-solid fa-paper-plane"></i> अभिप्राय पाठवा (Submit Feedback)
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact" class="contact-section scroll-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-map-location-dot"></i> आमच्याशी संपर्क करा</span>
+                    <h2 class="section-title">Contact Us | मुख्य कार्यालय व कारखाना</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid-layout">
+                    <div class="contact-card-info glass-card">
+                        <h3>गंगाई फार्म्स (Gangai Farms)</h3>
+                        <p class="contact-lead-text">पशुखाद्य उत्पादनातील अग्रगण्य नाव. सर्व प्रकारच्या पशु व पक्षी आहारासाठी संपर्क साधा.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <strong>कारखाना पत्ता:</strong>
+                                    <p>गट नं. २४८, तहसील फाट्याजवळ, नायगाव बाजार, जि. नांदेड.</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <strong>संपर्क क्रमांक:</strong>
+                                    <p><a href="tel:9156623051">9156623051</a> / <a href="tel:+919156623051">+91 9156623051</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <strong>ईमेल:</strong>
+                                    <p><a href="mailto:gangaifarms@gmail.com">gangaifarms@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-globe"></i></div>
+                                <div>
+                                    <strong>वेबसाइट:</strong>
+                                    <p><a href="https://www.Gangaifarms.com" target="_blank">www.Gangaifarms.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="quick-action-buttons">
+                            <a href="https://wa.me/919156623051?text=नमस्कार, मी गंगाई फार्म्सच्या संकेतस्थळावरून संपर्क साधत आहे." target="_blank" class="btn btn-whatsapp-full">
+                                <i class="fa-brands fa-whatsapp"></i> थेट WhatsApp संदेश पाठवा
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Map Container -->
+                    <div class="contact-card-map glass-card">
+                        <h3><i class="fa-solid fa-location-crosshairs"></i> नकाशावर आमचे स्थान (Location Map)</h3>
+                        <div class="map-embed-wrapper">
+                            <iframe 
+                                title="Gangai Farms Location"
+                                src="https://maps.google.com/maps?q=Naigaon+Bazar+Nanded+Maharashtra&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                                width="100%" 
+                                height="320" 
+                                style="border:0; border-radius:12px;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="section-container footer-content-grid">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <img src="ganagais.jpeg" alt="Gangai Farms Logo" onerror="this.src='ga2i.JPG'">
+                    <div class="footer-logo-text">
+                        <span class="footer-title">GANGAI FARMS</span>
+                        <span class="footer-sub">गंगाई फार्म्स | नायगाव बाजार, नांदेड</span>
+                    </div>
+                </div>
+                <p class="footer-about-text">
+                    उच्च प्रतीचे संतुलित पशु, पक्षी व शेळी आहार उत्पादक. दररोज २० मॅट्रिक टन उत्पादन क्षमतेसह पशुपालकांच्या सेवेत.
+                </p>
+                <div class="social-links">
+                    <a href="https://facebook.com/gangaifarms" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/gangaifarms" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://twitter.com/gangaifarms" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://wa.me/919156623051" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>द्रुत लिंक्स (Quick Links)</h4>
+                <ul>
+                    <li><a href="#home"><i class="fa-solid fa-angle-right"></i> मुख्य (Home)</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-angle-right"></i> आमच्याबद्दल (About Us)</a></li>
+                    <li><a href="#products"><i class="fa-solid fa-angle-right"></i> उत्पादने (Products)</a></li>
+                    <li><a href="#calculator"><i class="fa-solid fa-angle-right"></i> नफा कॅल्क्युलेटर</a></li>
+                    <li><a href="#feedback"><i class="fa-solid fa-angle-right"></i> अभिप्राय (Feedback)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col products-col">
+                <h4>उत्पादने (Our Feeds)</h4>
+                <ul>
+                    <li><a href="#products"><i class="fa-solid fa-cow"></i> Cattle Feed (पशुआहार)</a></li>
+                    <li><a href="#products"><i class="fa-solid fa-feather-pointed"></i> Poultry Feed (कुक्कुट आहार)</a></li>
+                    <li><a href="#products"><i class="fa-solid fa-shield-cat"></i> Goat Feed (शेळी आहार)</a></li>
+                    <li><a href="#products"><i class="fa-solid fa-pills"></i> Mineral Mixture & Supplements</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>संपर्क माहिती</h4>
+                <p><i class="fa-solid fa-location-dot"></i> नायगाव बाजार, जि. नांदेड</p>
+                <p><i class="fa-solid fa-phone"></i> 9156623051</p>
+                <p><i class="fa-solid fa-envelope"></i> gangaifarms@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="section-container bottom-flex">
+                <p>&copy; 2026 Gangai Farms (गंगाई फार्म्स). सर्व हक्क सुरक्षित.</p>
+                <p>Nourishing Livestock, Empowering Farmers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Floating WhatsApp Widget -->
+    <a href="https://wa.me/919156623051?text=नमस्कार, मला गंगाई फार्म्स उत्पादनांबद्दल माहिती हवी आहे." class="whatsapp-floating-widget" target="_blank" rel="noopener" title="WhatsApp वर गप्पा मारा">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-pulse"></span>
+        <span class="whatsapp-text-badge">WhatsApp संपर्क</span>
+    </a>
+
+    <!-- Back To Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Success Modal Toast -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-card glass-card">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>धन्यवाद! (Thank You!)</h3>
+            <p>आपला अभिप्राय यशस्वीरीत्या प्राप्त झाला आहे. आमचे प्रतिनिधी लवकरच आपल्याशी संपर्क साधतील.</p>
+            <button id="closeModalBtn" class="btn btn-primary-gold">ओके (Close)</button>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
